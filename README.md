@@ -1,4 +1,3 @@
-# Diabetes-Care-Multi-page-App
 # Diabetes Care — Streamlit Multi-page App
 
 A student machine-learning demonstration based on the diabetes dataset and a linear SVM classifier.
